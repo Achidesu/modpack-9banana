@@ -1,4 +1,3 @@
 {"projects":[{"id":"development","name":"Development","path":"projects/development","whitelist":"https://9panal.coreo.cc/whitelist/v1/75fcc081",
   "packwiz":"https://raw.githubusercontent.com/Achidesu/9banana-development_project-mod-sync/main/pack.toml"},
- {"id":"aroreaw","name":"test","path":"projects/aroreaw","theme":"magic",
-  "logo":"https://raw.githubusercontent.com/Achidesu/modpack-9banana/main/projects/aroreaw/logo.png"}]}
+ {"id":"aroreaw","name":"ห้องเรียนพิเศษ แห่งอาโรเรียว","path":"projects/aroreaw","theme":"magic"}]}

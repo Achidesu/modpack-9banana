@@ -1,3 +1,5 @@
-{"projects":[{"id":"development","name":"Development","path":"projects/development","whitelist":"https://9panal.coreo.cc/whitelist/v1/75fcc081",
+{"projects":[{"id":"development","name":"Development","path":"projects/development","private":true,"whitelist":"https://9panal.coreo.cc/whitelist/v1/75fcc081",
   "packwiz":"https://raw.githubusercontent.com/Achidesu/9banana-development_project-mod-sync/main/pack.toml"},
- {"id":"aroreaw","name":"ห้องเรียนพิเศษ แห่งอาโรเรียว","path":"projects/aroreaw","theme":"magic"}]}
+ {"id":"aroreaw","name":"ห้องเรียนพิเศษ แห่งอาโรเรียว","path":"projects/aroreaw","theme":"magic"},
+ {"id":"sangmap","name":"Sangmap","path":"projects/sangmap","private":true,"whitelist":"https://9panal.coreo.cc/whitelist/v1/32bf29a8","server":"sangmap.mc.coreo.cc",
+  "packwiz":"https://raw.githubusercontent.com/Achidesu/9banana-sangmap_project-mod-sync/main/pack.toml"}]}
